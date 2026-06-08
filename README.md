@@ -1,7 +1,5 @@
 **A Dataset and Benchmark for Copyright Infringement Unlearning from Text-to-Image Diffusion Models**
 
-#
-📄 Paper: https://github.com/rmpku/CPDM-page/blob/main/paper.pdf
 
 🔗 Link: https://c08947cdc762.ngrok.app/        
 
