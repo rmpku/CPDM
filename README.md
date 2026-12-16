@@ -1,5 +1,7 @@
 # CPDM
 
+![Demo](assets/demo.png)
+
 ## Directory Structure
 
 ```text
