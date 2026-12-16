@@ -2,13 +2,12 @@
 
 Official code repository for **A Dataset and Benchmark for Copyright Infringement Unlearning from Text-to-Image Diffusion Models**.
 
-📽️ Demo Video: https://github.com/rmpku/CPDM/tree/main/demo_video
+- 📄 **Paper**: [CPDM_arxiv.pdf](assets/CPDM_arxiv.pdf)
+- 🌐 **Project Page**: [https://rmpku.github.io/CPDM-page/](https://rmpku.github.io/CPDM-page/)
+- 📚 **Dataset**: [Dropbox](https://www.dropbox.com/scl/fo/rf967in3higx7vurkdy8p/h?dl=0&rlkey=8gu9h5gpq8am45znaixe7odye)
+- 📽️ **Demo Video**: [assets/demo_video.mp4](assets/demo_video.mp4)
 
-📚 Dataset: https://www.dropbox.com/scl/fo/rf967in3higx7vurkdy8p/h?dl=0&rlkey=8gu9h5gpq8am45znaixe7odye
-
-📄 Page: [https://rmpku.github.io/CPDM-page/](https://rmpku.github.io/CPDM-page/)
-
-![Demo](https://github.com/rmpku/CPDM/blob/main/demo.png)
+![Demo](assets/demo.png)
 
 ## Directory Structure
 
@@ -16,6 +15,12 @@ Official code repository for **A Dataset and Benchmark for Copyright Infringemen
 CPDM/
 ├── README.md
 ├── requirements.txt
+├── assets/                       # Paper PDF, figures, and demo media
+│   ├── CPDM_arxiv.pdf
+│   ├── CPDM-fig.png
+│   ├── demo.png
+│   ├── fig-5.png
+│   └── demo_video.mp4
 ├── cpdm/                         # Core CPDM Metric (CM) package
 │   ├── __init__.py
 │   └── metric.py                 # Eqs. (1)-(6): CLIP + InceptionV3 Gram + CM

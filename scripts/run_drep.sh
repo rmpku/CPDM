@@ -3,11 +3,11 @@ set -euo pipefail
 
 # Reproduce Table 9 on the full official D-Rep test set (4,000 image pairs).
 # Override paths via environment variables if desired:
-#   DREP_TAR=/path/to/test_pairs.tar DREP_LABELS=/path/to/labels.csv bash code/scripts/run_drep.sh
+#   DREP_TAR=/path/to/test_pairs.tar DREP_LABELS=/path/to/labels.csv bash scripts/run_drep.sh
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-CODE_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
-REPO_ROOT="$(cd "$CODE_ROOT/.." && pwd)"
+REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+CODE_ROOT="$REPO_ROOT"
 
 DREP_TAR="${DREP_TAR:-$REPO_ROOT/data/drep/test_pairs.tar}"
 DREP_LABELS="${DREP_LABELS:-$REPO_ROOT/data/drep/labels.csv}"
